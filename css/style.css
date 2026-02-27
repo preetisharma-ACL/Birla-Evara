@@ -743,6 +743,7 @@ body {
   width: 35px;
   height: 35px;
   border-radius: 50%;
+  flex-shrink: 0;
   background-color: #4c0b31;
   color: #ffffff;
   font-weight: 600;
@@ -1088,6 +1089,7 @@ body {
 .footer-bottom {
   border-top: 1px solid #333;
   margin-top: 45px;
+  margin-bottom: 70px;
   padding-top: 15px;
   text-align: center;
   font-size: 14px;
